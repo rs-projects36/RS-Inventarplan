@@ -46,6 +46,20 @@ python3 server.py
 
 Nötig ist nur Python 3.9 oder neuer, es gibt keine weiteren Pakete.
 
+## Testversion (Live-Demo)
+
+Für Interessierte steht eine separate Testversion von RS – Inventarplan
+zur Verfügung. Diese ermöglicht es, die Benutzeroberfläche und die
+Funktionen der Anwendung auszuprobieren.
+
+### Zugangsdaten
+
+| Benutzername | Passwort |
+|---|---|
+| `test` | `123456789` |
+
+Die Zugangsdaten sind ausschließlich für die Testversion vorgesehen.
+
 ## Einstellungen (optional)
 
 `.env.example` nach `.env` kopieren und anpassen.

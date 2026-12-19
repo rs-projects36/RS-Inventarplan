@@ -56,7 +56,7 @@ Funktionen der Anwendung auszuprobieren.
 
 | Benutzername | Passwort |
 |---|---|
-| `test` | `123456789` |
+| `test` | `12345678` |
 
 Die Zugangsdaten sind ausschließlich für die Testversion vorgesehen.
 
